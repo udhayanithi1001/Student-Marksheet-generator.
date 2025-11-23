@@ -50,18 +50,6 @@ C Programming Language
 
 Standard I/O Library (stdio.h)
 
-📥 How to Run the Program
-
-Clone this repository
-
-git clone https://github.com/yourusername/mark-sheet-generator.git
-
-
-Navigate to the project folder
-
-cd mark-sheet-generator
-
-
 Compile the program
 
 gcc marksheet.c -o marksheet
@@ -121,4 +109,5 @@ Color-coded output in terminal
 🤝 Contributing
 
 Feel free to fork the project, submit issues, or contribute improvements!
+
 
